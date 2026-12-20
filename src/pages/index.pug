@@ -1,5 +1,9 @@
 extends template
 
 block nav
-    nav
+    nav.menu
         +createMenu(dictMenu, 'Главная')
+
+block content
+    div.gallery
+        +createGallery(listImages)
