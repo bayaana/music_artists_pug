@@ -1,0 +1,18 @@
+include ../components/mixin.pug
+include ../components/data.pug
+
+doctype html
+html(lang="ru")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title #{title}
+    body
+        block nav
+        block header
+            header.header
+                p.header__slogan ♪ Музыка в лицах ♫
+        block content
+        block footer
+            footer.footer
+                p.footer__copyright &copy; 2026г Б9124-09.03.04 Неустроева Б.И.

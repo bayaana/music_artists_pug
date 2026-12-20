@@ -1,0 +1,6 @@
+mixin createMenu(menu, active)
+    each value, key in menu
+        if active == key
+            a.menu__link.menu__link--active(href= value)= key
+        else
+            a.menu__link(href= value)= key
