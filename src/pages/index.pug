@@ -7,3 +7,7 @@ block nav
 block content
     div.gallery
         +createGallery(listImages)
+    
+    article
+        each item in listSections
+            +createSection(item)

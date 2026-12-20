@@ -12,3 +12,11 @@ mixin createGallery(list)
                 img.gallery__img(src= require("../images/" + pict))
         else
             img.gallery__img(src= require("../images/" + pict))
+
+mixin createSection(item)
+    section.artist-card
+        div.artist-card__pict
+            img.artist-card__img(src= require("../images/" + item.image) alt=item.header)
+        h5.artist-card__title= item.header
+        p.artist-card__text= item.text
+            a.artist-card__link(href="#") &hellip;
