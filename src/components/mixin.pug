@@ -10,8 +10,8 @@ mixin createGallery(list)
         if pict == list[0]
             a.gallery__link(href= "artist.html")
                 img.gallery__img(src= require("../images/" + pict))
-        if pict == list[1]
-            img.gallery__img--large(src= require("../images/" + pict))
+        else if pict == list[1]
+            img.gallery__img.gallery__img--large(src= require("../images/" + pict))
         else
             img.gallery__img(src= require("../images/" + pict))
 
