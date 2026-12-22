@@ -16,7 +16,7 @@ mixin createGallery(list)
             img.gallery__img(src= require("../images/" + pict))
 
 mixin createSection(item)
-    section.artist-card
+    section.artist-card&attributes(attributes)
         div.artist-card__pict
             img.artist-card__img(src= require("../images/" + item.image) alt=item.header)
         h5.artist-card__title= item.header

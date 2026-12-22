@@ -20,7 +20,8 @@ $primary-color: rgb(43, 177, 249);
         text-decoration: none;
         @extend %header-item;
 
-        &:hover, &--active {
+        &:hover,
+        &--active {
             border-radius: 4px 4px 0 0;
             @extend %accent-colors;
         }
@@ -51,5 +52,79 @@ $primary-color: rgb(43, 177, 249);
     &__link,
     &__img--large {
         grid-row: 1 / span 2;
+    }
+}
+
+.content {
+    width: 80%;
+    margin: 0 auto;
+
+    &__row {
+        display: grid;
+        grid-template-columns: 1fr 5fr 1fr;
+        gap: 10px;
+
+        &--bottom {
+            align-items: end;
+            margin-top: 5px;
+        }
+    }
+
+    &__item {
+        width: 40%;
+    }
+
+    &__group {
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+.artist-card {
+    border: solid thin lightblue;
+    text-align: center;
+    padding: 5px;
+
+    &__pict {
+        width: 100px;
+        margin: 0 auto;
+    }
+
+    &__img {
+        width: 100%;
+    }
+
+    &__title,
+    &__text {
+        margin: 0;
+    }
+
+    &__link {
+        color: black;
+    }
+}
+
+.main-article {
+    background-color: lightblue;
+    border-radius: 24px;
+    text-align: center;
+    padding: 10px;
+
+    &__img {
+        width: 95%;
+        border-radius: 24px;
+    }
+
+    &__text {
+        text-align: justify;
+        margin: 10px auto;
+        width: 90%;
+    }
+
+    &__link {
+        display: block;
+        text-align: left;
+        color: black;
+        margin: 5px;
     }
 }
