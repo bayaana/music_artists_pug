@@ -5,6 +5,12 @@ mixin createMenu(menu, active)
         else
             a.menu__link(href= value)= key
 
+mixin createMenuArtist(menu, active)
+    each value, key in menu
+        a.menu__link(href= value)= key
+        if "Главная" == key
+            a.menu__link.menu__link--active(href="artist.html")= active
+
 mixin createGallery(list)
     each pict in list
         if pict == list[0]

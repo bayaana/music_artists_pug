@@ -28,11 +28,13 @@ $lg: 1024px;
 
         @media (min-width: $md) {
             width: 50%;
+            flex-grow: 1;
         }
 
         @media (min-width: $lg) {
             width: auto;
             padding: 10px;
+            flex-grow: 0;
         }
 
         &:hover,
