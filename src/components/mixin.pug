@@ -88,5 +88,6 @@ mixin createSort(levels, headers)
                     each header, index in headers
                         option(value=index + 1)= header
             label.sort__label
-                input.sort__checkbox(type="checkbox" name=name + 'Desc')
                 | По убыванию
+                input.sort__checkbox(type="checkbox" name=name + 'Desc')
+                

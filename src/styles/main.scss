@@ -263,3 +263,129 @@ $lg: 1024px;
         display: block;
     }
 }
+
+@each $block in graph, filter, sort {
+    .#{$block} {
+        width: 90%;
+        margin: 10px auto;
+        border-radius: 6px;
+
+        &__title {
+            background-color: lightblue;
+            border-radius: 5px;
+            font-weight: bold;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        &__form {
+            padding: 10px;
+        }
+
+        &__button {
+            margin-top: 8px;
+            padding: 6px 16px;
+            border: 1px solid $primary-color;
+            border-radius: 4px;
+            background-color: white;
+            cursor: pointer;
+
+            &:hover {
+                background-color: lightblue;
+            }
+        }
+    }
+}
+
+.graph {
+    &__subtitle {
+        margin: 10px 0;
+    }
+
+    &__label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    &__result {
+        margin: 0 10px 10px;
+    }
+}
+
+.filter {
+    $field-width: 340px;
+
+    &__label {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: $field-width;
+        margin-bottom: 8px;
+    }
+
+    &__input {
+        padding: 4px;
+        width: 120px;
+    }
+
+    @media (min-width: $md) {
+        &__range {
+            display: grid;
+            grid-template-columns: $field-width 160px;
+            gap: 12px;
+        }
+    }
+}
+
+.sort {
+    
+    &__label {
+        display: block;
+    }
+
+    &__select {
+        margin: 5px;
+        padding: 4px;
+    }
+
+    @media (min-width: $md) {
+        &__label {
+            display: inline-block;
+            margin-right: 10px;
+        }
+    }
+}
+
+// Таблица исполнителей
+.table-wrapper {
+    width: 90%;
+    margin: 10px auto;
+    overflow-x: auto;
+}
+
+.artists-table {
+    $space: 5px;
+    width: 100%;
+    border-collapse: collapse;
+
+    &__heading,
+    &__cell {
+        border: 1px solid lightblue;
+        padding: $space ($space * 2);
+        text-align: left;
+    }
+
+    &__heading {
+        background-color: lightblue;
+    }
+
+    &__row {
+        &:nth-child(even) {
+            background-color: #eff8ff;
+        }
+
+        &:hover {
+            background-color: #d5edff;
+        }
+    }
+}
