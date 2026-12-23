@@ -9,28 +9,17 @@ block content
         +createGallery(listImages)
 
     div.content
-        div.content__row
-            +createSection(listSections[0])
+        each item in listSections
+            +createSection(item)(class="content__item")
 
-            div.content__group
-                +createSection(listSections[1])(class="content__item")
-                +createSection(listSections[2])(class="content__item")
+        article.main-article.content__article
+            img.main-article__img(src= require("../images/" + mainArticle.image) alt=mainArticle.header)
 
-            +createSection(listSections[3])
+            h3.main-article__title= mainArticle.header
 
-        div.content__row.content__row--bottom
-            +createSection(listSections[4])
-
-            article.main-article
-                img.main-article__img(src= require("../images/" + mainArticle.image) alt=mainArticle.header)
-
-                h3.main-article__title= mainArticle.header
-
-                p.main-article__text= mainArticle.firstP
-                p.main-article__text= mainArticle.secondP
-                p.main-article__text= mainArticle.thirdP
-                p.main-article__text= mainArticle.fourthP
-
-                a.main-article__link(href="#") Подробнее
-
-            +createSection(listSections[5])
+            p.main-article__text= mainArticle.firstP
+            p.main-article__text= mainArticle.secondP
+            p.main-article__text= mainArticle.thirdP
+            p.main-article__text= mainArticle.fourthP
+            
+            a.main-article__link(href="#") Подробнее
