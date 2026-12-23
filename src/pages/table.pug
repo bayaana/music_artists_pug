@@ -29,4 +29,5 @@ block content
             +createSort(dictLevels, tableHeaders)
             input.sort__button(type="button" value="Сортировать")
 
-    +createTable(tableHeaders, tableArtists)
+    div.table-wrapper
+        +createTable(tableHeaders, tableArtists)

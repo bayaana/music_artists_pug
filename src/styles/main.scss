@@ -285,9 +285,6 @@ $lg: 1024px;
         &__button {
             margin-top: 8px;
             padding: 6px 16px;
-            border: 1px solid $primary-color;
-            border-radius: 4px;
-            background-color: white;
             cursor: pointer;
 
             &:hover {
@@ -306,34 +303,22 @@ $lg: 1024px;
         display: block;
         margin-bottom: 5px;
     }
-
-    &__result {
-        margin: 0 10px 10px;
-    }
 }
 
 .filter {
-    $field-width: 340px;
-
     &__label {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        max-width: $field-width;
-        margin-bottom: 8px;
+        display: block;
+        margin-bottom: 10px;
     }
 
     &__input {
-        padding: 4px;
-        width: 120px;
+        margin-left: 5px;
     }
 
-    @media (min-width: $md) {
-        &__range {
-            display: grid;
-            grid-template-columns: $field-width 160px;
-            gap: 12px;
-        }
+    &__range {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 10px;
     }
 }
 
@@ -360,19 +345,15 @@ $lg: 1024px;
 .table-wrapper {
     width: 90%;
     margin: 10px auto;
-    overflow-x: auto;
 }
 
 .artists-table {
-    $space: 5px;
+    $cell-padding: 5px;
     width: 100%;
-    border-collapse: collapse;
 
     &__heading,
     &__cell {
-        border: 1px solid lightblue;
-        padding: $space ($space * 2);
-        text-align: left;
+        padding: $cell-padding ($cell-padding * 2);
     }
 
     &__heading {
