@@ -1,3 +1,8 @@
+@mixin picture($size) {
+    max-width: $size;
+    margin: 0 auto;
+}
+
 $primary-color: rgb(43, 177, 249);
 $md: 768px;
 $lg: 1024px;
@@ -173,5 +178,82 @@ $lg: 1024px;
         text-align: left;
         color: black;
         margin: 5px;
+    }
+}
+
+.artist,
+.discography {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.artist__img,
+.album__img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+
+    &:hover {
+        box-shadow: 0 0 10px $primary-color;
+    }
+}
+
+.artist {
+    text-align: center;
+
+    &__pict {
+        @include picture(320px);
+    }
+
+    &__country,
+    &__genre {
+        margin: 6px 0;
+    }
+
+    &__text {
+        text-align: justify;
+        line-height: 1.5;
+    }
+}
+
+.discography {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+
+    &__title {
+        text-align: center;
+        margin: 8px 0;
+    }
+
+    @media (min-width: $md) {
+        grid-template-columns: repeat(3, 1fr);
+
+        &__title {
+            grid-column: 1 / 4;
+        }
+    }
+}
+
+.album {
+    border: 1px solid lightblue;
+    border-radius: 12px;
+    padding: 12px;
+
+    &__title {
+        text-align: center;
+        margin: 0 0 12px;
+    }
+
+    &__pict {
+        @include picture(200px);
+    }
+
+    &__subtitle {
+        font-weight: bold;
+    }
+
+    &__songs {
+        padding-left: 20px;
     }
 }
