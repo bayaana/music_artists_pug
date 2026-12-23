@@ -1,8 +1,11 @@
 extends template
 
 block append variables
-    - title = structures[0].menuItem
+    - const artist = listArtists[0]
+    - title = artist.header
 
 block nav
     nav.menu
         +createMenuArtist(dictMenu, artist.header)
+
+block content
