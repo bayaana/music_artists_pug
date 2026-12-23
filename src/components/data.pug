@@ -127,3 +127,524 @@ block variables
                 'albums': []
             }
         ]
+
+
+    //- Данные для таблицы исполнителей
+    -
+        const tableHeaders = [
+            'Исполнитель',
+            'Жанр',
+            'Страна',
+            'Год начала карьеры',
+            'Количество альбомов',
+            'Слушателей в месяц'
+        ]
+
+    -
+        const tableArtists = [
+            {
+                'name': 'Charli XCX',
+                'genre': 'Поп',
+                'country': 'Великобритания',
+                'startYear': 2008,
+                'albumCount': 13,
+                'listeners': 29551970
+            },
+            {
+                'name': 'Malcolm Todd',
+                'genre': 'R&B',
+                'country': 'США',
+                'startYear': 2022,
+                'albumCount': 3,
+                'listeners': 40353512
+            },
+            {
+                'name': 'Bad Bunny',
+                'genre': 'Латиноамериканская музыка',
+                'country': 'Пуэрто-Рико',
+                'startYear': 2016,
+                'albumCount': 6,
+                'listeners': 92653253
+            },
+            {
+                'name': 'Michael Jackson',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 1971,
+                'albumCount': 10,
+                'listeners': 87050962
+            },
+            {
+                'name': 'The Neighbourhood',
+                'genre': 'Рок',
+                'country': 'США',
+                'startYear': 2011,
+                'albumCount': 6,
+                'listeners': 49970161
+            },
+            {
+                'name': 'Twenty One Pilots',
+                'genre': 'Рок',
+                'country': 'США',
+                'startYear': 2009,
+                'albumCount': 8,
+                'listeners': 39187598
+            },
+            {
+                'name': 'ADÉLA',
+                'genre': 'Поп',
+                'country': 'Словакия',
+                'startYear': 2025,
+                'albumCount': 2,
+                'listeners': 35911145
+            },
+            {
+                'name': 'Lana Del Rey',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 2005,
+                'albumCount': 8,
+                'listeners': 67349162
+            },
+            {
+                'name': 'Chappell Roan',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 2017,
+                'albumCount': 1,
+                'listeners': 31466139
+            },
+            {
+                'name': 'PinkPantheress',
+                'genre': 'Электронная музыка',
+                'country': 'Великобритания',
+                'startYear': 2021,
+                'albumCount': 6,
+                'listeners': 31492623
+            },
+            {
+                'name': 'TV Girl',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 2010,
+                'albumCount': 5,
+                'listeners': 25544765
+            },
+            {
+                'name': 'Tame Impala',
+                'genre': 'Рок',
+                'country': 'Австралия',
+                'startYear': 2007,
+                'albumCount': 5,
+                'listeners': 60614071
+            },
+            {
+                'name': 'Bon Jovi',
+                'genre': 'Рок',
+                'country': 'США',
+                'startYear': 1983,
+                'albumCount': 16,
+                'listeners': 36276846
+            },
+            {
+                'name': 'Billy Joel',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 1971,
+                'albumCount': 13,
+                'listeners': 34085331
+            },
+            {
+                'name': 'Kendrick Lamar',
+                'genre': 'Хип-хоп',
+                'country': 'США',
+                'startYear': 2003,
+                'albumCount': 11,
+                'listeners': 70651187
+            },
+            {
+                'name': 'Сергей Лазарев',
+                'genre': 'Поп',
+                'country': 'Россия',
+                'startYear': 2000,
+                'albumCount': 12,
+                'listeners': 422556
+            },
+            {
+                'name': 'Дима Билан',
+                'genre': 'Поп',
+                'country': 'Россия',
+                'startYear': 2000,
+                'albumCount': 12,
+                'listeners': 706295
+            },
+            {
+                'name': 'aespa',
+                'genre': 'Поп',
+                'country': 'Южная Корея',
+                'startYear': 2020,
+                'albumCount': 2,
+                'listeners': 10611217
+            },
+            {
+                'name': 'TWICE',
+                'genre': 'Поп',
+                'country': 'Южная Корея',
+                'startYear': 2015,
+                'albumCount': 10,
+                'listeners': 14848813
+            },
+            {
+                'name': 'Gesaffelstein',
+                'genre': 'Электронная музыка',
+                'country': 'Франция',
+                'startYear': 2008,
+                'albumCount': 3,
+                'listeners': 14348436
+            },
+            {
+                'name': 'Olivia Rodrigo',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 2021,
+                'albumCount': 3,
+                'listeners': 67530037
+            },
+            {
+                'name': 'Градусы',
+                'genre': 'Поп',
+                'country': 'Россия',
+                'startYear': 2008,
+                'albumCount': 3,
+                'listeners': 751303
+            },
+            {
+                'name': 'IOWA',
+                'genre': 'Поп',
+                'country': 'Беларусь',
+                'startYear': 2009,
+                'albumCount': 2,
+                'listeners': 796549
+            },
+            {
+                'name': 'Green Apelsin',
+                'genre': 'Поп',
+                'country': 'Россия',
+                'startYear': 2020,
+                'albumCount': 2,
+                'listeners': 111809
+            },
+            {
+                'name': 'Король и Шут',
+                'genre': 'Рок',
+                'country': 'Россия',
+                'startYear': 1988,
+                'albumCount': 12,
+                'listeners': 541758
+            },
+            {
+                'name': 'SALUKI',
+                'genre': 'Хип-хоп',
+                'country': 'Россия',
+                'startYear': 2013,
+                'albumCount': 5,
+                'listeners': 481036
+            },
+            {
+                'name': 'Сироткин',
+                'genre': 'Рок',
+                'country': 'Россия',
+                'startYear': 2015,
+                'albumCount': 2,
+                'listeners': 939126
+            },
+            {
+                'name': 'Zoloto',
+                'genre': 'Поп',
+                'country': 'Россия',
+                'startYear': 2016,
+                'albumCount': 6,
+                'listeners': 230647
+            },
+            {
+                'name': 'Где Фантом?',
+                'genre': 'Рок',
+                'country': 'Россия',
+                'startYear': 2019,
+                'albumCount': 3,
+                'listeners': 287273
+            },
+            {
+                'name': 'Red Hot Chili Peppers',
+                'genre': 'Рок',
+                'country': 'США',
+                'startYear': 1982,
+                'albumCount': 13,
+                'listeners': 46528184
+            },
+            {
+                'name': 'Radiohead',
+                'genre': 'Рок',
+                'country': 'Великобритания',
+                'startYear': 1985,
+                'albumCount': 9,
+                'listeners': 46802108
+            },
+            {
+                'name': 'Weezer',
+                'genre': 'Рок',
+                'country': 'США',
+                'startYear': 1992,
+                'albumCount': 15,
+                'listeners': 21714890
+            },
+            {
+                'name': 'Nirvana',
+                'genre': 'Рок',
+                'country': 'США',
+                'startYear': 1987,
+                'albumCount': 3,
+                'listeners': 39270486
+            },
+            {
+                'name': 'Dominic Fike',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 2017,
+                'albumCount': 3,
+                'listeners': 47069298
+            },
+            {
+                'name': 'Childish Gambino',
+                'genre': 'Хип-хоп',
+                'country': 'США',
+                'startYear': 2008,
+                'albumCount': 8,
+                'listeners': 32973096
+            },
+            {
+                'name': 'Tyler, The Creator',
+                'genre': 'Хип-хоп',
+                'country': 'США',
+                'startYear': 2007,
+                'albumCount': 9,
+                'listeners': 37446332
+            },
+            {
+                'name': 'Frank Ocean',
+                'genre': 'R&B',
+                'country': 'США',
+                'startYear': 2011,
+                'albumCount': 3,
+                'listeners': 38509424
+            },
+            {
+                'name': 'Lauv',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 2015,
+                'albumCount': 2,
+                'listeners': 19082231
+            },
+            {
+                'name': 'beabadoobee',
+                'genre': 'Рок',
+                'country': 'Великобритания',
+                'startYear': 2017,
+                'albumCount': 3,
+                'listeners': 25674205
+            },
+            {
+                'name': 'KANA-BOON',
+                'genre': 'Рок',
+                'country': 'Япония',
+                'startYear': 2006,
+                'albumCount': 10,
+                'listeners': 3206366
+            },
+            {
+                'name': 'FLOW',
+                'genre': 'Рок',
+                'country': 'Япония',
+                'startYear': 1998,
+                'albumCount': 26,
+                'listeners': 2037525
+            },
+            {
+                'name': 'Odetari',
+                'genre': 'Электронная музыка',
+                'country': 'США',
+                'startYear': 2023,
+                'albumCount': 4,
+                'listeners': 7252707
+            },
+            {
+                'name': 'ABBA',
+                'genre': 'Поп',
+                'country': 'Швеция',
+                'startYear': 1972,
+                'albumCount': 9,
+                'listeners': 42178321
+            },
+            {
+                'name': 'Måneskin',
+                'genre': 'Рок',
+                'country': 'Италия',
+                'startYear': 2016,
+                'albumCount': 3,
+                'listeners': 23121998
+            },
+            {
+                'name': 'Gorillaz',
+                'genre': 'Электронная музыка',
+                'country': 'Великобритания',
+                'startYear': 1998,
+                'albumCount': 10,
+                'listeners': 37758224
+            },
+            {
+                'name': 'Videoclub',
+                'genre': 'Поп',
+                'country': 'Франция',
+                'startYear': 2018,
+                'albumCount': 1,
+                'listeners': 7535653
+            },
+            {
+                'name': 'Stromae',
+                'genre': 'Электронная музыка',
+                'country': 'Бельгия',
+                'startYear': 2005,
+                'albumCount': 3,
+                'listeners': 18419693
+            },
+            {
+                'name': 'Indila',
+                'genre': 'Поп',
+                'country': 'Франция',
+                'startYear': 2009,
+                'albumCount': 1,
+                'listeners': 14443326
+            },
+            {
+                'name': 'Metro Boomin',
+                'genre': 'Хип-хоп',
+                'country': 'США',
+                'startYear': 2009,
+                'albumCount': 18,
+                'listeners': 43172865
+            },
+            {
+                'name': 'The Marías',
+                'genre': 'Поп',
+                'country': 'США',
+                'startYear': 2016,
+                'albumCount': 2,
+                'listeners': 33473944
+            },
+            {
+                'name': 'Звери',
+                'genre': 'Рок',
+                'country': 'Россия',
+                'startYear': 2001,
+                'albumCount': 10,
+                'listeners': 375337
+            },
+            {
+                'name': 'Coldplay',
+                'genre': 'Рок',
+                'country': 'Великобритания',
+                'startYear': 1997,
+                'albumCount': 10,
+                'listeners': 94535469
+            },
+            {
+                'name': 'Vaundy',
+                'genre': 'Поп',
+                'country': 'Япония',
+                'startYear': 2019,
+                'albumCount': 2,
+                'listeners': 6227286
+            },
+            {
+                'name': 'Перемотка',
+                'genre': 'Рок',
+                'country': 'Россия',
+                'startYear': 2016,
+                'albumCount': 6,
+                'listeners': 388579
+            },
+            {
+                'name': 'SQWOZ BAB',
+                'genre': 'Хип-хоп',
+                'country': 'Россия',
+                'startYear': 2016,
+                'albumCount': 11,
+                'listeners': 553804
+            },
+            {
+                'name': 'DEAD BLONDE',
+                'genre': 'Электронная музыка',
+                'country': 'Россия',
+                'startYear': 2020,
+                'albumCount': 5,
+                'listeners': 639173
+            },
+            {
+                'name': 't.A.T.u.',
+                'genre': 'Поп',
+                'country': 'Россия',
+                'startYear': 1999,
+                'albumCount': 8,
+                'listeners': 11589394
+            }
+        ]
+    -
+        const dictOX = {
+            'Жанр': 'genre',
+            'Страна': 'country',
+            'Год начала карьеры': 'startYear'
+        }
+
+    -
+        const dictOY = {
+            'Максимальное количество слушателей': 'maxListeners',
+            'Минимальное количество слушателей': 'minListeners',
+            'Среднее количество слушателей': 'avgListeners'
+        }
+
+    -
+        const dictFilter = {
+            'Исполнитель': 'name',
+            'Жанр': 'genre',
+            'Страна': 'country'
+        }
+
+    -
+        const listRanges = [
+            {
+                'title': 'Год начала карьеры',
+                'name': 'startYear',
+                'min': 1900,
+                'max': 2026
+            },
+            {
+                'title': 'Количество альбомов',
+                'name': 'albumCount',
+                'min': 0,
+                'max': 99
+            },
+            {
+                'title': 'Слушателей в месяц',
+                'name': 'listeners',
+                'min': 100000,
+                'max': 100000000
+            }
+        ]
+
+    -
+        const dictLevels = {
+            'Первый уровень': 'sort1',
+            'Второй уровень': 'sort2',
+            'Третий уровень': 'sort3'
+        }

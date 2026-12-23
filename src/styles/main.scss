@@ -257,3 +257,9 @@ $lg: 1024px;
         padding-left: 20px;
     }
 }
+
+.graph {
+    &__label {
+        display: block;
+    }
+}

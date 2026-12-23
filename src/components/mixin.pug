@@ -39,3 +39,54 @@ mixin createAlbum(item)
         ul.album__songs
             each song in item.songs
                 li.album__song= song
+
+mixin createTable(headers, artists)
+    table.artists-table
+        thead
+            tr
+                each heading in headers
+                    th.artists-table__heading= heading
+        tbody
+            each item in artists
+                tr.artists-table__row
+                    td.artists-table__cell= item.name
+                    td.artists-table__cell= item.genre
+                    td.artists-table__cell= item.country
+                    td.artists-table__cell= item.startYear
+                    td.artists-table__cell= item.albumCount
+                    td.artists-table__cell= item.listeners
+
+mixin createAxis(options, type, name)
+    each value, key in options
+        label.graph__label
+            input.graph__input(type=type name=name value=value)
+            | #{key}
+
+mixin createTextField(options)
+    each value, key in options
+        label.filter__label
+            | #{key}
+            input.filter__input(type="text" name=value)
+
+mixin createRangeField(list)
+    each item in list
+        div.filter__range
+            label.filter__label
+                | #{item.title} от
+                input.filter__input(type="number" name=item.name + 'From' min=item.min max=item.max)
+            label.filter__label
+                | до
+                input.filter__input(type="number" name=item.name + 'To' min=item.min max=item.max)
+
+mixin createSort(levels, headers)
+    each name, title in levels
+        p.sort__level
+            label.sort__label
+                | #{title}
+                select.sort__select(name=name)
+                    option(value="0") Нет
+                    each header, index in headers
+                        option(value=index + 1)= header
+            label.sort__label
+                input.sort__checkbox(type="checkbox" name=name + 'Desc')
+                | По убыванию

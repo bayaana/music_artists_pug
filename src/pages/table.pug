@@ -1,0 +1,32 @@
+extends template
+
+block nav
+    nav.menu
+        +createMenu(dictMenu, 'Список исполнителей')
+
+block content 
+    details.graph(open)
+        summary.graph__title График
+        form.graph__form
+            h4.graph__subtitle Значения по оси OX
+            +createAxis(dictOX, 'radio', 'ox')
+
+            h4.graph__subtitle Значения по оси OY
+            +createAxis(dictOY, 'checkbox', 'oy')
+
+            input.graph__button(type="button" value="Построить")
+
+    details.filter(open)
+        summary.filter__title Фильтр
+        form.filter__form
+            +createTextField(dictFilter)
+            +createRangeField(listRanges)
+            input.filter__button(type="button" value="Найти")
+
+    details.sort(open)
+        summary.sort__title Сортировка
+        form.sort__form
+            +createSort(dictLevels, tableHeaders)
+            input.sort__button(type="button" value="Сортировать")
+
+    +createTable(tableHeaders, tableArtists)
