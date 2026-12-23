@@ -86,7 +86,7 @@ $lg: 1024px;
 
 .content {
     display: grid;
-    width: 80%;
+    width: 90%;
     margin: 0 auto;
     grid-template-columns: 1fr;
     grid-column-gap: 10px;
@@ -102,6 +102,7 @@ $lg: 1024px;
 
     @media (min-width: $lg) {
         grid-template-columns: 1fr 2fr 1fr 2fr 1fr;
+        width: 80%;
 
         &__item {
             &:nth-child(3) {
@@ -126,8 +127,12 @@ $lg: 1024px;
     padding: 5px;
 
     &__pict {
-        width: 100px;
+        width: 200px;
         margin: 0 auto;
+
+        @media (min-width: $lg) {
+            width: 100px;
+        }
     }
 
     &__img {
