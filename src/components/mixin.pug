@@ -28,3 +28,14 @@ mixin createSection(item)
         h5.artist-card__title= item.header
         p.artist-card__text= item.text
             a.artist-card__link(href="#") &hellip;
+
+mixin createAlbum(item)
+    div.album
+        h4.album__title= item.header
+        div.album__pict
+            img.album__img(src= require("../images/" + item.image) alt=item.header)
+        p.album__text= item.text
+        p.album__subtitle Известные композиции:
+        ul.album__songs
+            each song in item.songs
+                li.album__song= song
